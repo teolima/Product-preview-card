@@ -1,0 +1,108 @@
+@import url('https://fonts.gstatic.com" crossorigin');
+
+*{
+    box-sizing: border-box;
+    margin: 0;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    
+   
+    background-color: hsl(0, 0%, 100%);
+    width: 100%;
+    font-size: 16px;
+}
+
+.conteudo {
+   display: flex;
+   
+   
+}
+
+.conteudo .imagen img {
+  
+  
+    max-width: 100%;
+    height: auto;
+  
+}
+
+.texto {
+    max-width: 50%;
+    height: 50%;
+    padding: 40px;
+
+}
+
+.texto span {
+    line-height: 1.7;
+    font-weight: 200;
+}
+
+
+
+.texto h2 span {
+    text-transform: uppercase;
+}
+
+
+
+.texto p {
+    margin-top: 30px;
+    line-height: 1.5;
+    font-size: 0,875rem ;
+}
+
+.conteudo .texto aside {
+    
+    margin-top: 40px;
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.preco  h1{
+    color: hsl(158, 36%, 37%);
+}
+
+.preco span {
+    text-decoration: line-through;
+}
+
+button {
+    display: flex;
+    border-radius: 8px;
+    width: 300px;
+    margin-top: 30px;
+    background-color: hsl(158, 42%, 18%);
+    color: hsl(0, 0%, 100%);
+    justify-content: center;
+    height: 40px;
+    padding: 10px 20px;
+    gap: 8px;
+}
+
+button:hover {
+    background-color: hsl(158, 36%, 37%);
+    cursor: pointer;
+
+}
+
+@media (max-width: 860px) {
+
+    section .imagen{
+        content: url(assets/image-product-mobile.jpg);
+    }
+
+    .conteudo {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+     
+    }
+
+    .texto {
+        max-width: 100%;
+    }
+}
